@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 
+//
 const (
 	UsdToEur = 0.92
 	UsdToRub = 89.50
